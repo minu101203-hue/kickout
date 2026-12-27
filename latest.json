@@ -1,6 +1,6 @@
 {
- "version": "0.11.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/4123dacadd222c9b90aa0181b09400129fcf87fa/KickOut.jar",
- "sha256": "7c8812080e76939b241546f919ea7be40a8316e2776f5feb61960a904e573c02",
- "note": "헤딩·발리슛, 감아차기, 코너킥·골킥, 전적과 랭크, AI 골키퍼 약화"
+ "version": "0.11.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/6ffa2d5ccf1cffe7dde79a53e5b66ee62f9161a7/KickOut.jar",
+ "sha256": "5fb8aef4bfaeffcf3a89834166168db47d35e192afeda5ebda8bf9d75db62664",
+ "note": "드리블 자석 제거, 킥오프는 차야 시작, 캐릭터 한 줄 설명, 쓰러진 몸이 바닥에 묻히던 것 수정"
 }
