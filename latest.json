@@ -1,6 +1,6 @@
 {
- "version": "0.9.9",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/a6aa51d020334ba56fbc9620c21133136f7643f3/KickOut.jar",
- "sha256": "0c18dd1432365b69b45c214e59eddb9028d847bfde74dcb74ae5745a45ddb3f2",
- "note": "3인칭에서만 내 몸 보이기, 드리블 조종 개선, 스킬 설명 정리"
+ "version": "0.10.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/fbe5bbfb215bb82a5999780fa8f2703e86f4ba33/KickOut.jar",
+ "sha256": "59ac12f8e5ccbc2aeb76e45c9d1d1d91d5893e08354ebb5bf7303c35abf16d96",
+ "note": "배경음악과 응원, 원래 속도 리플레이, 뺏기 밸런스"
 }
