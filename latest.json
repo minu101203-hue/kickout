@@ -1,6 +1,6 @@
 {
- "version": "0.9.4",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/f13152b746a9e8c969bd3b51daf6d1fbf62ebd8a/KickOut.jar",
- "sha256": "5e78000f6ebf9927d380fe34370f8974470a3ef4fed336dc76abdc2fb1d297e8",
- "note": "1인칭 시야 가림, 연습장 골대, 달리기 몸 방향, 64 표시 수정"
+ "version": "0.9.5",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/91204327e2ab7cd8e8dbd1e36d2d9317d076bf7f/KickOut.jar",
+ "sha256": "1fbe300659c18630ec945bc331355bb34aa10ae4a331af90e0b487de66bec0a3",
+ "note": "연쇄 아웃, 스테미너 대폭 증가, 경기장 확대, 컷신 떨림 수정"
 }
