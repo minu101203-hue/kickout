@@ -1,6 +1,6 @@
 {
- "version": "0.9.3",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/88734b1cd233aff8aab5c88f3e7577d993fe3e55/KickOut.jar",
- "sha256": "e13223ba28aa531390f582aa95e4fa420fc76b347e69025aa89b698bf1013493",
- "note": "스킬 밸런스 대개편, 들어오면 닉네임 정하기, 다음부터는 서버를 안 꺼도 업데이트"
+ "version": "0.9.4",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/f13152b746a9e8c969bd3b51daf6d1fbf62ebd8a/KickOut.jar",
+ "sha256": "5e78000f6ebf9927d380fe34370f8974470a3ef4fed336dc76abdc2fb1d297e8",
+ "note": "1인칭 시야 가림, 연습장 골대, 달리기 몸 방향, 64 표시 수정"
 }
