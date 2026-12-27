@@ -1,6 +1,6 @@
 {
- "version": "0.14.1",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/2365494d9df06b29bcd20bba3e9c2dcebad49019/KickOut.jar",
- "sha256": "18aa28ece4a54412fd0f0dea1c490f9f8b92d993c6eef2a327e2935185ed9741",
- "note": "가만히 서 있을 때와 드리블할 때 자세를 사람답게 다시 만듦"
+ "version": "0.15.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/43f856a309c37449125fb1ff6a6a811cfd304ad5/KickOut.jar",
+ "sha256": "a7083136c5173b00a06ba73512a293616740fc57ea177eaf81c6bda23049499e",
+ "note": "궁극기 12개 추가 (4번 키), 기루·류크·아이작 스킬 교체, 밸런스 조정"
 }
