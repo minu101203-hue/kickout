@@ -1,6 +1,6 @@
 {
- "version": "0.15.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/43f856a309c37449125fb1ff6a6a811cfd304ad5/KickOut.jar",
- "sha256": "a7083136c5173b00a06ba73512a293616740fc57ea177eaf81c6bda23049499e",
- "note": "궁극기 12개 추가 (4번 키), 기루·류크·아이작 스킬 교체, 밸런스 조정"
+ "version": "0.15.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/c605a5d634f2839254c771c669c8daac206be089/KickOut.jar",
+ "sha256": "0ada6706ca8c2c06f83a53e65fb72ef430c7059377c8d71984b50c9542e6e784",
+ "note": "아웃 컷신 제거 (경기가 안 끊김), Tab 기록을 킥(시킨 것)과 아웃(당한 것)으로 나눔"
 }
