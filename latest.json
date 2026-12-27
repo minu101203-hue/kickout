@@ -1,6 +1,6 @@
 {
- "version": "0.13.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/e881ff0e1d6040c12c20a5289b495273e6938a51/KickOut.jar",
- "sha256": "a2b828048d9df3bd9241ca63958ac67bb8d2aae87ec7532aff3e6d8c2d2b8c20",
- "note": "칩·드라이브·무회전·땅볼슛, 오버헤드킥, 다이빙 헤딩, 백힐, 페이크 추가, 프리킥 벽, 1:1과 2:2에도 AI 키퍼, 태클 쿨타임 표시, 안 눌러도 되받아치던 버그 수정"
+ "version": "0.14.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/3b8618d0e55d0faff7fc7c5955d747cfd805e043/KickOut.jar",
+ "sha256": "3dad50996fbd0500e06ad6bc9a2ec4ba2c472432d62b249cc1f8fcc1fbc069f8",
+ "note": "Tab에 경기 타임라인, 연습장 골키퍼 연습, 세리머니 끊김 해결, 킥오프 강슛 금지, 연습장에서 선수를 바꾸면 외형이 바로 바뀜"
 }
