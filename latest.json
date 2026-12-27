@@ -1,6 +1,6 @@
 {
- "version": "0.17.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/2ce4dce4e245e621287110c3222baad9f6b1e7a9/KickOut.jar",
- "sha256": "8f1dc5d7398628649d16f1ac14e9b03cd6ecab08cbd71136a27bf9a0215445e8",
- "note": "경기 다시 보기(3인칭), 최근 15경기 전적, 선수·스킬 지표, 화면에 늘 뜨는 슛 기술 키 안내"
+ "version": "0.18.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/9df78537a9a883e8247116f131a7415b2de23efd/KickOut.jar",
+ "sha256": "b99f6370ab01121f9e671b240aa6bf1bc1cfc9d20b7797d605d1493cc1700822",
+ "note": "경기 끝 비교 화면, 리플레이 장면 저장, 드라이브슛 키 변경(앞으로 한 번 더), 페이크 삭제"
 }
