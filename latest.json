@@ -1,6 +1,6 @@
 {
- "version": "0.11.1",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/6ffa2d5ccf1cffe7dde79a53e5b66ee62f9161a7/KickOut.jar",
- "sha256": "5fb8aef4bfaeffcf3a89834166168db47d35e192afeda5ebda8bf9d75db62664",
- "note": "드리블 자석 제거, 킥오프는 차야 시작, 캐릭터 한 줄 설명, 쓰러진 몸이 바닥에 묻히던 것 수정"
+ "version": "0.12.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/99935303dfbc0ebdc73805606db265b363f76920/KickOut.jar",
+ "sha256": "588e8338a9dfd08418ec5f7da397242c30a8f2bddfb7d2238ad67927d3461683",
+ "note": "스킬은 Q 하나와 능력치 6개로 개편, 류크·펠 추가, 스로인·오프사이드 등 축구 규칙, 15분 경기, 라커룸, 드리블·AI 키퍼 동작 개선"
 }
