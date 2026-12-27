@@ -1,6 +1,6 @@
 {
- "version": "0.14.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/3b8618d0e55d0faff7fc7c5955d747cfd805e043/KickOut.jar",
- "sha256": "3dad50996fbd0500e06ad6bc9a2ec4ba2c472432d62b249cc1f8fcc1fbc069f8",
- "note": "Tab에 경기 타임라인, 연습장 골키퍼 연습, 세리머니 끊김 해결, 킥오프 강슛 금지, 연습장에서 선수를 바꾸면 외형이 바로 바뀜"
+ "version": "0.14.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/2365494d9df06b29bcd20bba3e9c2dcebad49019/KickOut.jar",
+ "sha256": "18aa28ece4a54412fd0f0dea1c490f9f8b92d993c6eef2a327e2935185ed9741",
+ "note": "가만히 서 있을 때와 드리블할 때 자세를 사람답게 다시 만듦"
 }
