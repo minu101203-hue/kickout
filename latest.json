@@ -1,6 +1,6 @@
 {
- "version": "0.10.1",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/75f0efdaaba3238df134507e5de9fb3affac68f0/KickOut.jar",
- "sha256": "b2235df03c98e32f65018a3eb73220d24e97d35b25f8da455cff9e1d06105bac",
- "note": "끊김과 느려짐 수정: 리소스팩·몸·컷신·경기장 가볍게"
+ "version": "0.11.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/4123dacadd222c9b90aa0181b09400129fcf87fa/KickOut.jar",
+ "sha256": "7c8812080e76939b241546f919ea7be40a8316e2776f5feb61960a904e573c02",
+ "note": "헤딩·발리슛, 감아차기, 코너킥·골킥, 전적과 랭크, AI 골키퍼 약화"
 }
