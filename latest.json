@@ -1,6 +1,6 @@
 {
- "version": "0.16.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/4e702f27dc0b9a8165ab8ecf81191ee0ffc35885/KickOut.jar",
- "sha256": "06454e6b35634e1191b081c4fe20fc1be3102fd3d40f53a56b9ef2a5825001a0",
- "note": "팀 이름과 로고, 캐릭터 밴, 포지션별 선택 창, 새 UI와 음악, 개인 연습장, 밸런스 조정 (처음 켤 때 경기장을 다시 짓는다)"
+ "version": "0.17.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/2ce4dce4e245e621287110c3222baad9f6b1e7a9/KickOut.jar",
+ "sha256": "8f1dc5d7398628649d16f1ac14e9b03cd6ecab08cbd71136a27bf9a0215445e8",
+ "note": "경기 다시 보기(3인칭), 최근 15경기 전적, 선수·스킬 지표, 화면에 늘 뜨는 슛 기술 키 안내"
 }
