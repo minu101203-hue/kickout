@@ -1,6 +1,6 @@
 {
- "version": "0.9.6",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/d935908d4e0ca7e2c6baabccca729a9027142a2f/KickOut.jar",
- "sha256": "d8f1a62f4f0d16f6e9224151412df21db9f3c4fe083dbd29a6bd541e3486147f",
- "note": "연쇄 아웃, 스테미너 대폭 증가, 경기장 확대, 컷신 떨림 수정"
+ "version": "0.9.7",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/1d668306b147c60bbfd58fc2af2006945872a09e/KickOut.jar",
+ "sha256": "68d0265f24d344d8a8c73b4e8c3e14d01aa9cb5c8cf38bdccfd0ec31b423ef13",
+ "note": "킥오프 방향, 연쇄 아웃, 스테미너 대폭 증가, 경기장 확대, 벽 끼임과 떨림 수정"
 }
