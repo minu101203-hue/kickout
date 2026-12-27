@@ -1,6 +1,6 @@
 {
- "version": "0.10.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/fbe5bbfb215bb82a5999780fa8f2703e86f4ba33/KickOut.jar",
- "sha256": "59ac12f8e5ccbc2aeb76e45c9d1d1d91d5893e08354ebb5bf7303c35abf16d96",
- "note": "배경음악과 응원, 원래 속도 리플레이, 뺏기 밸런스"
+ "version": "0.10.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/75f0efdaaba3238df134507e5de9fb3affac68f0/KickOut.jar",
+ "sha256": "b2235df03c98e32f65018a3eb73220d24e97d35b25f8da455cff9e1d06105bac",
+ "note": "끊김과 느려짐 수정: 리소스팩·몸·컷신·경기장 가볍게"
 }
