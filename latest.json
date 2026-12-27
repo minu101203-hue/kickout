@@ -1,6 +1,6 @@
 {
- "version": "0.12.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/99935303dfbc0ebdc73805606db265b363f76920/KickOut.jar",
- "sha256": "588e8338a9dfd08418ec5f7da397242c30a8f2bddfb7d2238ad67927d3461683",
- "note": "스킬은 Q 하나와 능력치 6개로 개편, 류크·펠 추가, 스로인·오프사이드 등 축구 규칙, 15분 경기, 라커룸, 드리블·AI 키퍼 동작 개선"
+ "version": "0.13.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/e881ff0e1d6040c12c20a5289b495273e6938a51/KickOut.jar",
+ "sha256": "a2b828048d9df3bd9241ca63958ac67bb8d2aae87ec7532aff3e6d8c2d2b8c20",
+ "note": "칩·드라이브·무회전·땅볼슛, 오버헤드킥, 다이빙 헤딩, 백힐, 페이크 추가, 프리킥 벽, 1:1과 2:2에도 AI 키퍼, 태클 쿨타임 표시, 안 눌러도 되받아치던 버그 수정"
 }
