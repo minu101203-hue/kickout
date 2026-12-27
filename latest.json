@@ -1,6 +1,6 @@
 {
- "version": "0.9.8",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/0780720ddb54b7530044b854d293e67e2c90eb7d/KickOut.jar",
- "sha256": "d84f761f13f72d257edb6a9c3e4ee31e99111b3230b556b40855f991a6f995bd",
- "note": "골문으로 들어갈 공을 막았을 때만 선방으로 세요"
+ "version": "0.9.9",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/a6aa51d020334ba56fbc9620c21133136f7643f3/KickOut.jar",
+ "sha256": "0c18dd1432365b69b45c214e59eddb9028d847bfde74dcb74ae5745a45ddb3f2",
+ "note": "3인칭에서만 내 몸 보이기, 드리블 조종 개선, 스킬 설명 정리"
 }
