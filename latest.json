@@ -1,6 +1,6 @@
 {
- "version": "0.18.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/9df78537a9a883e8247116f131a7415b2de23efd/KickOut.jar",
- "sha256": "b99f6370ab01121f9e671b240aa6bf1bc1cfc9d20b7797d605d1493cc1700822",
- "note": "경기 끝 비교 화면, 리플레이 장면 저장, 드라이브슛 키 변경(앞으로 한 번 더), 페이크 삭제"
+ "version": "0.18.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/b57eb9c0368624d90a6817ae3bbdb7e93f171b38/KickOut.jar",
+ "sha256": "bbc7b6d54ee06560aea7b4d979e4bc676a5b6e45296bd84410880914b16ea4f2",
+ "note": "깨진 화면 수정, 프리킥·킥오프 때 점프로 움직이던 것, 킥오프 직접 골 무효, 태클 반칙 완화, 칩슛 뒷걸음 제거"
 }
