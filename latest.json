@@ -1,6 +1,6 @@
 {
- "version": "0.20.2",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/12ce2b92dfc1d217fdfb841d839f7d6e5dc8f759/KickOut.jar",
- "sha256": "f73b8ccb184e1a70462de6e063bf947d5e440d7d908429eb288464716b5a2eb1",
- "note": "슛 모으는 시간 1.6초 → 1초, 공 속도는 0.20.0 때로 되돌림"
+ "version": "0.20.3",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/dd526e401f02714efcb9eadc7da13eeb8b456443/KickOut.jar",
+ "sha256": "8746a16fbb4500ec1e1ae1a732b08ab86743e4b5c08bf9f5cab69a470ab4309f",
+ "note": "슛 모으는 시간 1초, 연쇄 아웃 삭제(한 번 찬 공은 한 명만), 킥오프는 차기 전까지 모두 고정"
 }
