@@ -1,6 +1,6 @@
 {
- "version": "0.18.1",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/b57eb9c0368624d90a6817ae3bbdb7e93f171b38/KickOut.jar",
- "sha256": "bbc7b6d54ee06560aea7b4d979e4bc676a5b6e45296bd84410880914b16ea4f2",
- "note": "깨진 화면 수정, 프리킥·킥오프 때 점프로 움직이던 것, 킥오프 직접 골 무효, 태클 반칙 완화, 칩슛 뒷걸음 제거"
+ "version": "0.19.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/78aab962a94f56af62c4c2587c2d804119eb5f57/KickOut.jar",
+ "sha256": "46d444f1eee00ebfb32a3c44e50cae2c472f2c018350d702506f71d013b62a30",
+ "note": "AI 키퍼 강화, 밴 넘기기와 1밴·2픽 단계 표시, 공이 선 밖으로 완전히 나간 뒤 코너킥·골킥·스로인, 킥오프 공 몰기 버그 수정, 킥오프 무작위"
 }
