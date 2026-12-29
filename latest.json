@@ -1,6 +1,6 @@
 {
- "version": "0.20.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/765abe7b0f54b5c02822933f8568d45a5a2decb0/KickOut.jar",
- "sha256": "b7bff7b57000ba58045ad08753a373343aac504013f7f38ec6891bcf657a9557",
- "note": "팀 고르기 창(연습장 3번), 발밑 공 표시, 라켄 궁극기 조준 수정, AI 키퍼 강화, 밴 넘기기, 공이 선 밖으로 나가야 코너킥·골킥·스로인"
+ "version": "0.20.1",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/92fbaa605c8a02bd06581d4f00c0605bfd35ab71/KickOut.jar",
+ "sha256": "0d5777b2594c267213b1da5f5ae16356e6b331c9ec4e9304d235a283e1fc7c81",
+ "note": "슛 속도 25% 증가, 연속 킥 표시 삭제, 킥오프는 차기 전까지 아무도 못 움직임"
 }
