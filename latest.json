@@ -1,6 +1,6 @@
 {
- "version": "0.19.0",
- "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/78aab962a94f56af62c4c2587c2d804119eb5f57/KickOut.jar",
- "sha256": "46d444f1eee00ebfb32a3c44e50cae2c472f2c018350d702506f71d013b62a30",
- "note": "AI 키퍼 강화, 밴 넘기기와 1밴·2픽 단계 표시, 공이 선 밖으로 완전히 나간 뒤 코너킥·골킥·스로인, 킥오프 공 몰기 버그 수정, 킥오프 무작위"
+ "version": "0.20.0",
+ "url": "https://raw.githubusercontent.com/minu101203-hue/kickout/765abe7b0f54b5c02822933f8568d45a5a2decb0/KickOut.jar",
+ "sha256": "b7bff7b57000ba58045ad08753a373343aac504013f7f38ec6891bcf657a9557",
+ "note": "팀 고르기 창(연습장 3번), 발밑 공 표시, 라켄 궁극기 조준 수정, AI 키퍼 강화, 밴 넘기기, 공이 선 밖으로 나가야 코너킥·골킥·스로인"
 }
